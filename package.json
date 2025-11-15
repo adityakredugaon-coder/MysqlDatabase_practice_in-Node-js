@@ -1,0 +1,17 @@
+{
+  "name": "practice-sql-database-in-node-js",
+  "version": "1.0.0",
+  "description": "",
+  "main": "Db_teachers.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.1.0",
+    "mysql": "^2.18.1"
+  }
+}
